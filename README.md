@@ -158,7 +158,7 @@ Commit your code and swap driver/navigator if you're pairing.
 
 In `client/components/Authenticated.tsx`:
 
-- [ ] Explore `Authenticated.tsx` and the use of `isAuthenticated`
+- [x] Explore `Authenticated.tsx` and the use of `isAuthenticated`
   <details style="padding-left: 2em">
     <summary>More about <code>Authenticated.tsx</code></summary>
 
@@ -169,8 +169,8 @@ In `client/components/Authenticated.tsx`:
     Right now there is a placeholder `useIsAuthenticated` hook which is hard-coded to return `true`.
   </details>
   
-- [ ] Import the `useAuth0` hook from within `@auth0/auth0-react`
-- [ ] Call `useAuth0` within the `useIsAuthenticated` **function**, destructure the `isAuthenticated` **property** out of it and return this boolean variable
+- [x] Import the `useAuth0` hook from within `@auth0/auth0-react`
+- [x] Call `useAuth0` within the `useIsAuthenticated` **function**, destructure the `isAuthenticated` **property** out of it and return this boolean variable
   <details style="padding-left: 2em">
     <summary>More about <code>useIsAuthenticated</code></summary>
 
