@@ -8,8 +8,8 @@ Our task is to complete the authentication implementation of this app.
 
 ### 0. Installation and migrations
 
-- [ ] Clone this repo and `cd` into the new directory
-- [ ] Install packages, run migrations and seeds, and start the dev server with `npm run dev`
+- [x] Clone this repo and `cd` into the new directory
+- [x] Install packages, run migrations and seeds, and start the dev server with `npm run dev`
   <details style="padding-left: 2em">
     <summary>Tip</summary>
 
@@ -23,7 +23,7 @@ Our task is to complete the authentication implementation of this app.
     ```
   </details>
 
-- [ ] Visit [http://localhost:5173](http://localhost:5173) in your browser
+- [x] Visit [http://localhost:5173](http://localhost:5173) in your browser
 
 ---
 
@@ -55,7 +55,7 @@ In order to complete the implementation of authentication for this app, we need 
 
 ### 1. Getting familiar with the app
 
-- [ ] Explore the existing codebase
+- [x] Explore the existing codebase
   <details style="padding-left: 2em">
     <summary>More about exploring the codebase</summary>
     
@@ -64,7 +64,7 @@ In order to complete the implementation of authentication for this app, we need 
     For example, this codebase uses [`styled-components`](https://www.styled-components.com). There is also a nice use of `props.children` in the `<Authenticated>` components.
   </details>
 
-- [ ] Get familiar with the user interface
+- [x] Get familiar with the user interface
   <details style="padding-left: 2em">
     <summary>Tips</summary>
     At this stage it's normal that "Sign out" displays (as if you were logged in), even though you're not logged in.
@@ -79,8 +79,8 @@ In order to complete the implementation of authentication for this app, we need 
 ## Auth0 setup
 
 ### 2. Creating your user account
-- [ ] Open your browser, go to Auth0.com and sign up for a new account
-- [ ] Use the following settings to configure your user
+- [x] Open your browser, go to Auth0.com and sign up for a new account
+- [x] Use the following settings to configure your user
   <details style="padding-left: 2em">
     <summary>User configuration settings (including value 1️⃣)</summary>
 
@@ -92,8 +92,8 @@ In order to complete the implementation of authentication for this app, we need 
   </details>
 
 ### 3. Creating the "application"
-- [ ] Go to **Applications**, and click the **Create Application** button
-- [ ] Use the following settings to configure your application
+- [x] Go to **Applications**, and click the **Create Application** button
+- [x] Use the following settings to configure your application
   <details style="padding-left: 2em">
     <summary>App configuration settings (including value 2️⃣)</summary>
 
@@ -112,14 +112,14 @@ In order to complete the implementation of authentication for this app, we need 
 
 ### 4. Creating the application API
 
-- [ ] On the side bar, expand **Applications**, click on **APIs**, then click the **Create API** button
+- [x] On the side bar, expand **Applications**, click on **APIs**, then click the **Create API** button
   <details style="padding-left: 2em">
     <summary>More about the API</summary>
 
     In order to protect our routes in the server-side, we need to verify that tokens passed from the client are valid. Creating an API that is linked to the Auth0 Application, the one that you just created, will check the token's validity.
   </details>
-- [ ] Give your API a name, for example, "fruits"
-- [ ] Set the **Identifier** field to be `https://fruits/api` 3️⃣, this value will be used as our `audience` later
+- [x] Give your API a name, for example, "fruits"
+- [x] Set the **Identifier** field to be `https://fruits/api` 3️⃣, this value will be used as our `audience` later
 
 ---
 
