@@ -207,13 +207,13 @@ Currently, when we are signed in, we still see "john.doe" rendered as the nickna
 
 In `client/components/Nav.tsx`:
 
-- [ ] Delete the hard-coded value for `user` and replace it with the `user` object from `useAuth0`
+- [x] Delete the hard-coded value for `user` and replace it with the `user` object from `useAuth0`
   <details style="padding-left: 2em">
     <summary>More about <code>user</code> in <code>Nav.tsx</code></summary>
 
     Notice how `user?.nickname` has a question mark in front of it. This is called the [optional chaining operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining). When we sign in, the user object may still be null while the `user` object is being fetched from Auth0. This optional chaining operator will prevent the app from crashing if the user object is null (while the user is authenticated).
   </details>
-- [ ] When a user is signed in, try `console.log`ing the `user` object. You'll see that it has a `nickname` property; this is what is being rendered in `Nav.tsx`. You may try rendering other properties, such as `name`, `email`, or `image`.
+- [x] When a user is signed in, try `console.log`ing the `user` object. You'll see that it has a `nickname` property; this is what is being rendered in `Nav.tsx`. You may try rendering other properties, such as `name`, `email`, or `image`.
 
 <br />
 
@@ -223,7 +223,7 @@ Commit your code and swap driver/navigator if you're pairing.
 
 We only want to allow a user to use our server routes if the user has been authenticated. We can retrieve a JWT token from Auth0 with `getAccessTokenSilently`, we want to pass it as a header when calling our server-side routes.
 
-- [ ] In `client/components/Fruits.tsx` destructure `getAccessTokenSilently`, and call it in the `handleAdd` event handler to retrieve a token. Note: `getAccessTokenSilently` returns a Promise.
+- [x] In `client/components/Fruits.tsx` destructure `getAccessTokenSilently`, and call it in the `handleAdd` event handler to retrieve a token. Note: `getAccessTokenSilently` returns a Promise.
   <details style="padding-left: 2em">
     <summary>Tips</summary>
 
@@ -246,8 +246,8 @@ We only want to allow a user to use our server routes if the user has been authe
     ```
   </details>
 
-- [ ] Pass `token` to the `addFruit` function as the second parameter
-- [ ] Repeat the same steps for `handleUpdate` and `handleDelete`
+- [x] Pass `token` to the `addFruit` function as the second parameter
+- [x] Repeat the same steps for `handleUpdate` and `handleDelete`
 
 Commit your code and swap driver/navigator if you're pairing.
 
