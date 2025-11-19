@@ -185,9 +185,9 @@ Now is a good time to commit your changes and swap driver/navigator if you're pa
 
 In `client/components/Nav.tsx`:
 
-- [ ] Import the `useAuth0` hook from `@auth0/auth0-react` and use it inside the `<Nav>` component
-- [ ] Destructure the `logout`, and `loginWithRedirect` functions out of the `useAuth0` hook
-- [ ] Call these functions in the two handlers (instead of the `console.log` placeholders)
+- [x] Import the `useAuth0` hook from `@auth0/auth0-react` and use it inside the `<Nav>` component
+- [x] Destructure the `logout`, and `loginWithRedirect` functions out of the `useAuth0` hook
+- [x] Call these functions in the two handlers (instead of the `console.log` placeholders)
   <details style="padding-left: 2em">
     <summary>More about login and logout handlers</summary>
 
