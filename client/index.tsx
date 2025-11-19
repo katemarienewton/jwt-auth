@@ -19,11 +19,11 @@ root.render(
    * TODO: replace the empty strings below with your own domain, clientId, and audience
    */
   <Auth0Provider
-    domain=""
-    clientId=""
+    domain="kate-marie-n.au.auth0.com"
+    clientId="QcOos4bVXBc7cENsFBefQQtafXPyj3r5"
     authorizationParams={{
       redirect_uri: window.location.origin,
-      audience: '',
+      audience: 'https://fruits/api',
     }}
   >
     <QueryClientProvider client={queryClient}>

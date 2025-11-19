@@ -128,7 +128,7 @@ In order to complete the implementation of authentication for this app, we need 
 
 In `client/index.tsx`:
 
-- [ ] Observe how `<Auth0Provider>` has been used in `client/index.tsx`
+- [x] Observe how `<Auth0Provider>` has been used in `client/index.tsx`
   <details style="padding-left: 2em">
     <summary>More about <code>&lt;Auth0Provider&gt;</code></summary>
 
@@ -137,7 +137,7 @@ In `client/index.tsx`:
     - `<Auth0Provider>` has some attributes with no values... yet
   </details>
 
-- [ ] Set the values in each attribute of `<Auth0Provider>` to the proper values from previous steps, marked 1️⃣, 2️⃣, and 3️⃣
+- [x] Set the values in each attribute of `<Auth0Provider>` to the proper values from previous steps, marked 1️⃣, 2️⃣, and 3️⃣
   <details style="padding-left: 2em">
     <summary>More about these attributes</summary>
 
@@ -150,7 +150,7 @@ In `client/index.tsx`:
     | `audience` | See 3️⃣ above, `https://fruits/api`                                 |
   </details>
 
-- [ ] Refresh your browser and check the **Network** tab in the **DevTools**, if you see errors, then double check the steps above
+- [x] Refresh your browser and check the **Network** tab in the **DevTools**, if you see errors, then double check the steps above
 
 Commit your code and swap driver/navigator if you're pairing.
 
